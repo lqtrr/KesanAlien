@@ -1,4 +1,4 @@
-# KẺ SĂN ALIEN – Bản Contra (cuộn ngang)
+# KẺ SĂN ALIEN –(cuộn ngang)
 
 Đề tài 22 – Nhóm game Khoa học viễn tưởng.
 Công nghệ thị giác máy tính: **Hand Tracking** (MediaPipe) + **Object Detection** (YOLOv8n).
