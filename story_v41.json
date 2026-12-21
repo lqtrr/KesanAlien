@@ -1,0 +1,173 @@
+{
+  "scenes": {
+    "intro": {
+      "title": "Tiếng gõ thứ tư",
+      "lines": ["Ba người còn tỉnh. Bốn tiếng gõ.", "Mình đã ra lệnh cập bến lúc nào?"],
+      "choices": ["Gõ trả lời", "Nghe thêm"],
+      "hints": ["Gõ hai nhịp lên kính", "Ghi lại giọng cầu cứu"]
+    },
+    "linh": {
+      "title": "Khoang 01 · Linh, kỹ sư điện",
+      "lines": ["Loa — Ben, mở đi! Tôi sắp hết hơi!", "Linh lắc đầu. Môi cô vẫn mím chặt."],
+      "choices": ["Mở khoang", "Để lát nữa"],
+      "hints": ["Che cho Linh nối nguồn trong 9 giây", "Có thể quay lại trước khi vào tổ"]
+    },
+    "power": {
+      "title": "Bảng điện · Phòng thí nghiệm",
+      "lines": ["{capacity}", "Khí độc đã tràn tới chỗ Minh…"],
+      "choices": ["Bật quạt lọc", "Bật đèn quét"],
+      "hints": ["Giảm khí độc · Oxy 12 giây", "Lộ địch tàng hình theo nhịp"]
+    },
+    "minh": {
+      "title": "Khoang 02 · Minh, bác sĩ",
+      "lines": ["Minh — Có nghe tôi ho trên loa chứ?", "Dây mic này đứt từ hôm qua rồi."],
+      "choices": ["Mở khoang", "Để lát nữa"],
+      "hints": ["Trong tổ · Hồi 35 máu khi còn ≤30", "Có thể quay lại trước khi vào tổ"]
+    },
+    "gate": {
+      "title": "Cửa cách ly",
+      "lines": ["Giọng Linh — An ơi, mở cửa cho chị!", "{linh_reply}"],
+      "choices": ["Kiểm tra bản ghi", "Mở ngay"],
+      "hints": ["Lộ phục kích 6 giây", "Qua cửa ngay, không quét"]
+    },
+    "an": {
+      "title": "Khoang 03 · An, liên lạc viên",
+      "lines": ["An — Em đã khóa kênh của anh rồi.", "Sao lệnh cập bến vẫn phát từ tổ?"],
+      "choices": ["Mở khoang", "Để lát nữa"],
+      "hints": ["Chặn đợt gọi lính đầu, báo hở giáp", "Có thể quay lại trước khi vào tổ"]
+    },
+    "arena": {
+      "title": "Cửa vào tổ · Đã cứu {count}/3",
+      "lines": ["{roster}", "{appeal}"],
+      "choices": ["Quay lại cứu", "Vào tổ"],
+      "hints": ["Về khoang còn người", "Khóa cửa · Đấu Hoàng hậu"]
+    },
+    "signal": {
+      "title": "Kênh thật · Máy phát đã tắt",
+      "lines": ["{thanks}", "Tàu cứu hộ — Ben? Nghe rõ không?"],
+      "choices": ["Gọi tàu vào đón", "Giữ im lặng"],
+      "hints": ["Gọi tàu vào đón", "Tàu sẽ đợi ngoài trạm"]
+    }
+  },
+  "priority": ["Quạt trước, Linh sẽ bật đèn", "Đèn trước, Linh sẽ bật quạt"],
+  "revisit": {
+    "linh": ["Linh lau kính, viết thêm hai chữ.", "“An đâu?”"],
+    "minh": ["Minh — Cậu quay lại thật à?", "Tôi còn đúng một liều. Để dành cho cậu."],
+    "an": ["An — Anh đến đón em đấy à?", "Gõ thử lên kính đi. Để em biết là anh."],
+    "lamp": ["An — Em thấy đèn rồi! Đừng tin loa.", "Lệnh cập bến phát từ tổ Hoàng hậu!"]
+  },
+  "labels": {
+    "backup": "Linh — Chọn đi. Hệ kia tôi lo.",
+    "single": "Chỉ đủ điện cho một hệ. Bỏ qua sẽ bật quạt.",
+    "near": "Linh — Tôi ở đây. Hỏi nó ám hiệu đi.",
+    "far": "Linh vẫn trong khoang. Ai gọi An?",
+    "all": "Linh gõ. Minh gõ. An gõ.",
+    "missing": "Còn kẹt · {pods}",
+    "find_an": "Linh — Em tôi vẫn còn gõ, Ben ạ.",
+    "find_linh": "An — Chị Linh sợ tối lắm. Xin anh…",
+    "find_minh": "An — Bác sĩ nhường em bình oxy cuối.",
+    "promise": "Mình đã hứa đưa cả ba về…",
+    "together": "An — Lần này, để bọn em cứu anh.",
+    "defer": "Khoang {pod} còn khóa. Có thể trở lại trước khi vào tổ.",
+    "return": "Đường cứu hộ dẫn về khoang {pod}."
+  },
+  "aftermath": {
+    "both": "Minh — An, nghe đi. Tim cậu ấy đấy.",
+    "minh": "Minh — Mạch đều rồi. Cậu làm tôi sợ đấy.",
+    "an": "An — Kênh sạch rồi. Anh thử nói đi.",
+    "quiet": "Ba nhịp trôi qua. Không còn tiếng thứ tư."
+  },
+  "legacy": {
+    "dock": "Ben — Mình dặn mỗi người gõ một tiếng nếu còn tỉnh.",
+    "lab": "Khí độc đang tràn vào khoang 02.",
+    "distress": "Tàu cứu hộ — Đã nhận tín hiệu. Chúng tôi đang vào trạm."
+  },
+  "travel": {
+    "dock": ["Ba tiếng gõ trên kính…", "Tiếng thứ tư lại phát ra từ loa."],
+    "lab": ["Cốc… cốc… Có ai gõ lên vách?"],
+    "backup": "Linh — An đấy! Nháy đèn cho em tôi đi!",
+    "alone": "Có hình bàn tay cạnh công tắc. Thử bật đèn xem…",
+    "answered": "Mình đã báo cho An biết rồi.",
+    "distress": ["Tàu cứu hộ — Đang tiến vào theo chỉ dẫn."],
+    "witness": "Minh — Khoan! Tôi có gọi các anh đâu!",
+    "warning": "Họ nghe nhầm kênh rồi. Phải tìm An!"
+  },
+  "pages": {
+    "reply": ["Cốc, cốc. Loa nhại lại cả hai tiếng.", "Giọng thì thầm — Im đi! Nó đang học."],
+    "listen": ["Đèn thứ tư lóe lên. Lại tiếng ho ấy.", "Cả chỗ ngắt hơi cũng giống hệt…"],
+    "dock": ["Cửa sau khóa rồi. Mình phải đi tiếp.", "Theo đèn sàn đến khoang 01."],
+    "linh": ["Linh — Ben, nhìn hai bên cửa!", "Che cho tôi. Chỉ chín giây thôi."],
+    "breaker": ["Linh — Hồi bé, cứ tối là An gõ vách.", "Tôi nháy đèn. Nó mới chịu ngủ."],
+    "lamp": ["An — Chị Linh? Em thấy đèn rồi!", "Đến nửa máu, giáp nó hở bốn giây."],
+    "both": ["Linh — Nghe quạt chạy chưa? Đèn cũng sáng rồi."],
+    "fan": ["Gió mát rồi. Mình có thêm thời gian thở."],
+    "default_fan": ["Quạt lọc tự bật. Khí độc đang loãng dần."],
+    "scan": ["Đèn vừa quét qua… Có thứ đang ẩn nấp!"],
+    "reply_clue": ["Loa — Cốc, cốc. Cứu tôi với!", "Nó ghép tiếng gõ của mình vào lời cầu cứu."],
+    "listen_clue": ["Lại tiếng ho. Đúng đoạn mình đã thu.", "Lần này nó ghép thêm lệnh cập bến."],
+    "skip_clue": ["Cứ sau ba tiếng gõ trên kính…", "Loa lại phát lệnh cập bến bằng giọng mình."],
+    "wave": ["Hai bản ghi trùng khít.", "Có thứ đang nhử tàu cứu hộ đến đây."],
+    "minh": ["Minh — Tay cậu còn run hơn tay tôi.", "Còn một liều thôi. Tôi để dành cho cậu."],
+    "checked": ["Bản ghi lặp đúng từng nhịp thở.", "Sáu giây nữa là mất dấu phục kích!"],
+    "direct": ["Mình mở cửa mà chưa quét…", "Phải để mắt đến cả hai bên."],
+    "an": ["An — Chị Linh đâu rồi?", "Em gõ mãi mà chẳng thấy chị đâu."],
+    "sisters": ["An — Sao chị lâu thế?", "Linh — Tại em gõ bé quá. Lại đây nào."],
+    "transmitter": ["Giọng mình — An toàn rồi. Cứ cập bến.", "Dây máy phát nằm trong tay mình…"],
+    "arena_reply": ["Hoàng hậu gõ lại hai nhịp của mình!", "Chính nó là máy phát. Phải cắt sóng!"],
+    "arena_listen": ["Hoàng hậu ho y hệt Minh. Rồi…", "Nó ra lệnh cập bến bằng giọng mình!"],
+    "arena_skip": ["Hoàng hậu gõ lên vách. Từ trên loa,", "giọng mình ra lệnh cập bến!"],
+    "sent": ["Ben — Trạm đã sạch.", "Tàu cứu hộ — Nghe rõ. Chúng tôi vào đây."],
+    "silent": ["Mình buông nút phát. Tàu đợi ngoài trạm."],
+    "restored": ["Linh — Có điện rồi. An, nghe chị không?", "…Có tiếng gõ bên kia vách."],
+    "restored_late": ["Linh — Có điện rồi! An, lại đây."],
+    "queen": ["Hoàng hậu — Ai còn tỉnh…", "…gõ lên kính một lần nhé."]
+  },
+  "journal": {
+    "intro_skip": "Ben đi thẳng đến khoang 01. Tàu cứu hộ đang nhận lệnh giả.",
+    "lamp": "Đáp bằng đèn. An báo điểm yếu từ xa, giáp hở 4 giây đầu pha hai.",
+    "heal": "Minh đã dùng liều cấp cứu duy nhất, hồi 35 máu.",
+    "blocked": "An gây nhiễu thành công. Đợt gọi lính đầu đã bị chặn.",
+    "won": "Đã hạ Hoàng hậu và ngắt máy phát giả giọng."
+  },
+  "missions": {
+    "dock": "Đến khoang 01",
+    "power": "Tìm bảng điện sau trạm oxy",
+    "minh": "Tìm Minh ở khoang 02",
+    "gate": "Mở cửa, truy tín hiệu giả",
+    "an": "Tìm An ở khoang 03",
+    "arena": "Kiểm tra đội trước khi vào tổ",
+    "boss": "Hạ Hoàng hậu để cắt sóng giả",
+    "return": "Quay lại cứu {name} · Khoang 0{number}",
+    "done": "Đã cắt sóng giả"
+  },
+  "endings": {
+    "all": ["3/3 · Linh, Minh và An gõ lên kính. Ba tiếng.", "{memory} {ship}", "Ben mỉm cười — Lần này thì đủ rồi."],
+    "some": ["{count}/3 · {aboard} lên tàu cùng Ben.", "Tiếng gõ còn vọng từ khoang {missing}.", "{coordinates}"],
+    "alone": ["0/3 · Ben nghe lại ba tiếng gõ trong khoang tàu trống.", "{ship} Ba chấm sáng còn trên bản đồ.", "Ben — Tôi nhớ đường rồi. Tôi sẽ quay lại."]
+  },
+  "memories": {
+    "reply": "Ben chờ. Không ai gõ lại.",
+    "listen": "Minh ho. Chỉ một lần.",
+    "skip": "Đèn thứ tư tắt.",
+    "lamp": "An gõ. Linh nháy đèn đáp lại."
+  },
+  "responses": {
+    "sent": {
+      "ship": "Tàu cứu hộ vào bến.",
+      "coordinates": "Ben gửi tọa độ. Đội cứu hộ đã lên đường."
+    },
+    "silent": {
+      "ship": "Tàu đợi ngoài trạm.",
+      "coordinates": "Ben lưu tọa độ — Tôi sẽ quay lại đón các bạn."
+    }
+  },
+  "failures": {
+    "escort": ["Linh chưa kịp nối nguồn.", "Đứng sát Linh để đỡ hoặc bắn hạ quái có dấu đỏ."],
+    "gas": ["Cạn oxy trong phòng thí nghiệm.", "Lấy mặt nạ trước hố. Bật quạt để giảm khí độc."],
+    "fall": ["Rơi xuống vực.", "Lấy đà trên sàn chắc rồi nhảy trước mép hố."],
+    "lunge": ["Trúng cú lao của Hoàng hậu.", "Né vệt báo lao hoặc gây nhiễu lúc nó lấy đà."],
+    "boss": ["Gục trong tổ Hoàng hậu.", "Giáp khép rồi. Dùng radar của Ben hoặc đòn nặng."],
+    "bullet": ["Trúng đạn của địch.", "Mở khiên đỡ đạn rồi phản công giữa hai loạt bắn."],
+    "contact": ["Bị quái áp sát.", "Giữ khoảng cách hoặc lướt qua khi địch lấy đà."]
+  }
+}

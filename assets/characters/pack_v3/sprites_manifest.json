@@ -1,0 +1,647 @@
+{
+  "characters": {
+    "swampfire": {
+      "idle": [
+        {
+          "file": "swampfire/swampfire_idle_01.png",
+          "width": 108,
+          "height": 189
+        },
+        {
+          "file": "swampfire/swampfire_idle_02.png",
+          "width": 108,
+          "height": 188
+        },
+        {
+          "file": "swampfire/swampfire_idle_03.png",
+          "width": 109,
+          "height": 181
+        },
+        {
+          "file": "swampfire/swampfire_idle_04.png",
+          "width": 109,
+          "height": 189
+        },
+        {
+          "file": "swampfire/swampfire_idle_05.png",
+          "width": 115,
+          "height": 177
+        },
+        {
+          "file": "swampfire/swampfire_idle_06.png",
+          "width": 115,
+          "height": 177
+        },
+        {
+          "file": "swampfire/swampfire_idle_07.png",
+          "width": 117,
+          "height": 177
+        },
+        {
+          "file": "swampfire/swampfire_idle_08.png",
+          "width": 120,
+          "height": 177
+        }
+      ],
+      "walk": [
+        {
+          "file": "swampfire/swampfire_walk_01.png",
+          "width": 99,
+          "height": 189
+        },
+        {
+          "file": "swampfire/swampfire_walk_02.png",
+          "width": 119,
+          "height": 189
+        },
+        {
+          "file": "swampfire/swampfire_walk_03.png",
+          "width": 122,
+          "height": 187
+        },
+        {
+          "file": "swampfire/swampfire_walk_04.png",
+          "width": 130,
+          "height": 188
+        }
+      ],
+      "fire_attack": [
+        {
+          "file": "swampfire/swampfire_fire_attack_01.png",
+          "width": 123,
+          "height": 172
+        },
+        {
+          "file": "swampfire/swampfire_fire_attack_02.png",
+          "width": 185,
+          "height": 176
+        },
+        {
+          "file": "swampfire/swampfire_fire_attack_03.png",
+          "width": 205,
+          "height": 175
+        },
+        {
+          "file": "swampfire/swampfire_fire_attack_04.png",
+          "width": 204,
+          "height": 169
+        }
+      ],
+      "plant_skill": [
+        {
+          "file": "swampfire/swampfire_plant_skill_01.png",
+          "width": 178,
+          "height": 146
+        },
+        {
+          "file": "swampfire/swampfire_plant_skill_02.png",
+          "width": 198,
+          "height": 154
+        },
+        {
+          "file": "swampfire/swampfire_plant_skill_03.png",
+          "width": 191,
+          "height": 155
+        },
+        {
+          "file": "swampfire/swampfire_plant_skill_04.png",
+          "width": 211,
+          "height": 171
+        }
+      ],
+      "running": [
+        {
+          "file": "swampfire/swampfire_running_01.png",
+          "width": 148,
+          "height": 162
+        },
+        {
+          "file": "swampfire/swampfire_running_02.png",
+          "width": 151,
+          "height": 160
+        },
+        {
+          "file": "swampfire/swampfire_running_03.png",
+          "width": 149,
+          "height": 161
+        },
+        {
+          "file": "swampfire/swampfire_running_04.png",
+          "width": 153,
+          "height": 162
+        },
+        {
+          "file": "swampfire/swampfire_running_05.png",
+          "width": 149,
+          "height": 162
+        }
+      ],
+      "fireball_attack": [
+        {
+          "file": "swampfire/swampfire_fireball_attack_01.png",
+          "width": 210,
+          "height": 169
+        },
+        {
+          "file": "swampfire/swampfire_fireball_attack_02.png",
+          "width": 209,
+          "height": 163
+        },
+        {
+          "file": "swampfire/swampfire_fireball_attack_03.png",
+          "width": 210,
+          "height": 167
+        },
+        {
+          "file": "swampfire/swampfire_fireball_attack_04.png",
+          "width": 210,
+          "height": 168
+        }
+      ],
+      "vine_skill": [
+        {
+          "file": "swampfire/swampfire_vine_skill_01.png",
+          "width": 188,
+          "height": 154
+        },
+        {
+          "file": "swampfire/swampfire_vine_skill_02.png",
+          "width": 223,
+          "height": 152
+        },
+        {
+          "file": "swampfire/swampfire_vine_skill_03.png",
+          "width": 278,
+          "height": 156
+        },
+        {
+          "file": "swampfire/swampfire_vine_skill_04.png",
+          "width": 270,
+          "height": 162
+        }
+      ]
+    },
+    "humungousaur": {
+      "heavy_walk": [
+        {
+          "file": "humungousaur/humungousaur_heavy_walk_01.png",
+          "width": 187,
+          "height": 239
+        },
+        {
+          "file": "humungousaur/humungousaur_heavy_walk_02.png",
+          "width": 199,
+          "height": 238
+        },
+        {
+          "file": "humungousaur/humungousaur_heavy_walk_03.png",
+          "width": 202,
+          "height": 222
+        },
+        {
+          "file": "humungousaur/humungousaur_heavy_walk_04.png",
+          "width": 203,
+          "height": 234
+        },
+        {
+          "file": "humungousaur/humungousaur_heavy_walk_05.png",
+          "width": 202,
+          "height": 236
+        },
+        {
+          "file": "humungousaur/humungousaur_heavy_walk_06.png",
+          "width": 206,
+          "height": 210
+        }
+      ],
+      "seismic_punch": [
+        {
+          "file": "humungousaur/humungousaur_seismic_punch_01.png",
+          "width": 214,
+          "height": 302
+        },
+        {
+          "file": "humungousaur/humungousaur_seismic_punch_02.png",
+          "width": 215,
+          "height": 291
+        },
+        {
+          "file": "humungousaur/humungousaur_seismic_punch_03.png",
+          "width": 214,
+          "height": 281
+        },
+        {
+          "file": "humungousaur/humungousaur_seismic_punch_04.png",
+          "width": 216,
+          "height": 290
+        },
+        {
+          "file": "humungousaur/humungousaur_seismic_punch_05.png",
+          "width": 217,
+          "height": 256
+        },
+        {
+          "file": "humungousaur/humungousaur_seismic_punch_06.png",
+          "width": 216,
+          "height": 279
+        }
+      ],
+      "charging_running": [
+        {
+          "file": "humungousaur/humungousaur_charging_running_01.png",
+          "width": 253,
+          "height": 219
+        },
+        {
+          "file": "humungousaur/humungousaur_charging_running_02.png",
+          "width": 251,
+          "height": 192
+        },
+        {
+          "file": "humungousaur/humungousaur_charging_running_03.png",
+          "width": 245,
+          "height": 219
+        },
+        {
+          "file": "humungousaur/humungousaur_charging_running_04.png",
+          "width": 252,
+          "height": 210
+        },
+        {
+          "file": "humungousaur/humungousaur_charging_running_05.png",
+          "width": 253,
+          "height": 194
+        }
+      ],
+      "ground_slam_sonic_clap": [
+        {
+          "file": "humungousaur/humungousaur_ground_slam_sonic_clap_01.png",
+          "width": 253,
+          "height": 283
+        },
+        {
+          "file": "humungousaur/humungousaur_ground_slam_sonic_clap_02.png",
+          "width": 253,
+          "height": 293
+        },
+        {
+          "file": "humungousaur/humungousaur_ground_slam_sonic_clap_03.png",
+          "width": 254,
+          "height": 230
+        },
+        {
+          "file": "humungousaur/humungousaur_ground_slam_sonic_clap_04.png",
+          "width": 253,
+          "height": 230
+        },
+        {
+          "file": "humungousaur/humungousaur_ground_slam_sonic_clap_05.png",
+          "width": 253,
+          "height": 227
+        }
+      ]
+    },
+    "big_chill": {
+      "gliding_pose": [
+        {
+          "file": "big_chill/big_chill_gliding_pose_01.png",
+          "width": 612,
+          "height": 558
+        }
+      ],
+      "ice_breath_pose": [
+        {
+          "file": "big_chill/big_chill_ice_breath_pose_01.png",
+          "width": 627,
+          "height": 585
+        }
+      ],
+      "flying_swooping": [
+        {
+          "file": "big_chill/big_chill_flying_swooping_01.png",
+          "width": 325,
+          "height": 203
+        },
+        {
+          "file": "big_chill/big_chill_flying_swooping_02.png",
+          "width": 236,
+          "height": 207
+        },
+        {
+          "file": "big_chill/big_chill_flying_swooping_03.png",
+          "width": 276,
+          "height": 150
+        },
+        {
+          "file": "big_chill/big_chill_flying_swooping_04.png",
+          "width": 275,
+          "height": 216
+        }
+      ],
+      "ice_shard_attack": [
+        {
+          "file": "big_chill/big_chill_ice_shard_attack_01.png",
+          "width": 236,
+          "height": 198
+        },
+        {
+          "file": "big_chill/big_chill_ice_shard_attack_02.png",
+          "width": 304,
+          "height": 197
+        },
+        {
+          "file": "big_chill/big_chill_ice_shard_attack_03.png",
+          "width": 345,
+          "height": 197
+        },
+        {
+          "file": "big_chill/big_chill_ice_shard_attack_04.png",
+          "width": 275,
+          "height": 202
+        }
+      ],
+      "freeze_beam_attack": [
+        {
+          "file": "big_chill/big_chill_freeze_beam_attack_01.png",
+          "width": 316,
+          "height": 240
+        },
+        {
+          "file": "big_chill/big_chill_freeze_beam_attack_02.png",
+          "width": 315,
+          "height": 201
+        },
+        {
+          "file": "big_chill/big_chill_freeze_beam_attack_03.png",
+          "width": 315,
+          "height": 200
+        },
+        {
+          "file": "big_chill/big_chill_freeze_beam_attack_04.png",
+          "width": 316,
+          "height": 207
+        }
+      ]
+    },
+    "feedback": {
+      "agile_pose": [
+        {
+          "file": "feedback/feedback_agile_pose_01.png",
+          "width": 574,
+          "height": 551
+        }
+      ],
+      "electric_blast_pose": [
+        {
+          "file": "feedback/feedback_electric_blast_pose_01.png",
+          "width": 669,
+          "height": 603
+        }
+      ],
+      "running_sprint": [
+        {
+          "file": "feedback/feedback_running_sprint_01.png",
+          "width": 187,
+          "height": 151
+        },
+        {
+          "file": "feedback/feedback_running_sprint_02.png",
+          "width": 200,
+          "height": 156
+        },
+        {
+          "file": "feedback/feedback_running_sprint_03.png",
+          "width": 200,
+          "height": 155
+        },
+        {
+          "file": "feedback/feedback_running_sprint_04.png",
+          "width": 187,
+          "height": 160
+        },
+        {
+          "file": "feedback/feedback_running_sprint_05.png",
+          "width": 188,
+          "height": 156
+        }
+      ],
+      "jump_aerial_spin": [
+        {
+          "file": "feedback/feedback_jump_aerial_spin_01.png",
+          "width": 151,
+          "height": 135
+        },
+        {
+          "file": "feedback/feedback_jump_aerial_spin_02.png",
+          "width": 178,
+          "height": 168
+        },
+        {
+          "file": "feedback/feedback_jump_aerial_spin_03.png",
+          "width": 154,
+          "height": 147
+        },
+        {
+          "file": "feedback/feedback_jump_aerial_spin_04.png",
+          "width": 179,
+          "height": 175
+        },
+        {
+          "file": "feedback/feedback_jump_aerial_spin_05.png",
+          "width": 167,
+          "height": 153
+        }
+      ],
+      "electric_whip_tail": [
+        {
+          "file": "feedback/feedback_electric_whip_tail_01.png",
+          "width": 206,
+          "height": 158
+        },
+        {
+          "file": "feedback/feedback_electric_whip_tail_02.png",
+          "width": 247,
+          "height": 155
+        },
+        {
+          "file": "feedback/feedback_electric_whip_tail_03.png",
+          "width": 352,
+          "height": 151
+        },
+        {
+          "file": "feedback/feedback_electric_whip_tail_04.png",
+          "width": 163,
+          "height": 151
+        }
+      ],
+      "overcharge_blast": [
+        {
+          "file": "feedback/feedback_overcharge_blast_01.png",
+          "width": 164,
+          "height": 159
+        },
+        {
+          "file": "feedback/feedback_overcharge_blast_02.png",
+          "width": 196,
+          "height": 159
+        },
+        {
+          "file": "feedback/feedback_overcharge_blast_03.png",
+          "width": 271,
+          "height": 162
+        },
+        {
+          "file": "feedback/feedback_overcharge_blast_04.png",
+          "width": 288,
+          "height": 176
+        },
+        {
+          "file": "feedback/feedback_overcharge_blast_05.png",
+          "width": 159,
+          "height": 158
+        }
+      ]
+    },
+    "way_big": {
+      "giant_walking": [
+        {
+          "file": "way_big/way_big_giant_walking_01.png",
+          "width": 174,
+          "height": 312
+        },
+        {
+          "file": "way_big/way_big_giant_walking_02.png",
+          "width": 189,
+          "height": 307
+        },
+        {
+          "file": "way_big/way_big_giant_walking_03.png",
+          "width": 171,
+          "height": 312
+        },
+        {
+          "file": "way_big/way_big_giant_walking_04.png",
+          "width": 199,
+          "height": 309
+        },
+        {
+          "file": "way_big/way_big_giant_walking_05.png",
+          "width": 187,
+          "height": 309
+        },
+        {
+          "file": "way_big/way_big_giant_walking_06.png",
+          "width": 167,
+          "height": 311
+        }
+      ],
+      "cosmic_ray_attack": [
+        {
+          "file": "way_big/way_big_cosmic_ray_attack_01.png",
+          "width": 175,
+          "height": 326
+        },
+        {
+          "file": "way_big/way_big_cosmic_ray_attack_02.png",
+          "width": 186,
+          "height": 326
+        },
+        {
+          "file": "way_big/way_big_cosmic_ray_attack_03.png",
+          "width": 182,
+          "height": 293
+        },
+        {
+          "file": "way_big/way_big_cosmic_ray_attack_04.png",
+          "width": 233,
+          "height": 293
+        },
+        {
+          "file": "way_big/way_big_cosmic_ray_attack_05.png",
+          "width": 236,
+          "height": 293
+        },
+        {
+          "file": "way_big/way_big_cosmic_ray_attack_06.png",
+          "width": 193,
+          "height": 291
+        },
+        {
+          "file": "way_big/way_big_cosmic_ray_attack_07.png",
+          "width": 230,
+          "height": 221
+        },
+        {
+          "file": "way_big/way_big_cosmic_ray_attack_08.png",
+          "width": 229,
+          "height": 222
+        },
+        {
+          "file": "way_big/way_big_cosmic_ray_attack_09.png",
+          "width": 230,
+          "height": 221
+        },
+        {
+          "file": "way_big/way_big_cosmic_ray_attack_10.png",
+          "width": 229,
+          "height": 221
+        },
+        {
+          "file": "way_big/way_big_cosmic_ray_attack_11.png",
+          "width": 230,
+          "height": 222
+        }
+      ],
+      "giant_walk_stomp": [
+        {
+          "file": "way_big/way_big_giant_walk_stomp_01.png",
+          "width": 174,
+          "height": 246
+        },
+        {
+          "file": "way_big/way_big_giant_walk_stomp_02.png",
+          "width": 183,
+          "height": 235
+        },
+        {
+          "file": "way_big/way_big_giant_walk_stomp_03.png",
+          "width": 217,
+          "height": 232
+        },
+        {
+          "file": "way_big/way_big_giant_walk_stomp_04.png",
+          "width": 142,
+          "height": 244
+        },
+        {
+          "file": "way_big/way_big_giant_walk_stomp_05.png",
+          "width": 144,
+          "height": 248
+        }
+      ],
+      "cosmic_charge": [
+        {
+          "file": "way_big/way_big_cosmic_charge_01.png",
+          "width": 156,
+          "height": 224
+        },
+        {
+          "file": "way_big/way_big_cosmic_charge_02.png",
+          "width": 153,
+          "height": 224
+        },
+        {
+          "file": "way_big/way_big_cosmic_charge_03.png",
+          "width": 152,
+          "height": 220
+        },
+        {
+          "file": "way_big/way_big_cosmic_charge_04.png",
+          "width": 153,
+          "height": 219
+        }
+      ]
+    }
+  },
+  "total_frames": 116
+}

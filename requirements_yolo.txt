@@ -1,0 +1,2 @@
+# Tải Ultralytics/PyTorch và model COCO yolov8n.pt để nhận diện chai/điện thoại.
+ultralytics>=8.3,<9

@@ -1,0 +1,409 @@
+{
+  "OXY_OBJECTS": [
+    "bottle",
+    "cup"
+  ],
+  "GATE_OBJECTS": [
+    "book",
+    "remote"
+  ],
+  "KEY_OBJECTS": [
+    "cell phone",
+    "phone"
+  ],
+  "FORMS": {
+    "human": {
+      "vn": "Ben",
+      "col": [
+        90,
+        210,
+        120
+      ],
+      "spd": 240,
+      "jump": 650,
+      "size": [
+        34,
+        64
+      ],
+      "dur": 0,
+      "dmg_in": 1.0
+    },
+    "swampfire": {
+      "vn": "Swampfire",
+      "col": [
+        255,
+        140,
+        40
+      ],
+      "spd": 230,
+      "jump": 640,
+      "size": [
+        40,
+        78
+      ],
+      "dur": 20,
+      "dmg_in": 0.8
+    },
+    "humungousaur": {
+      "vn": "Humungousaur",
+      "col": [
+        240,
+        120,
+        60
+      ],
+      "spd": 200,
+      "jump": 600,
+      "size": [
+        60,
+        100
+      ],
+      "dur": 20,
+      "dmg_in": 0.5
+    },
+    "bigchill": {
+      "vn": "Big Chill",
+      "col": [
+        150,
+        220,
+        255
+      ],
+      "spd": 250,
+      "jump": 0,
+      "size": [
+        42,
+        80
+      ],
+      "dur": 18,
+      "dmg_in": 0.8
+    },
+    "feedback": {
+      "vn": "Feedback",
+      "col": [
+        255,
+        240,
+        80
+      ],
+      "spd": 260,
+      "jump": 660,
+      "size": [
+        36,
+        72
+      ],
+      "dur": 20,
+      "dmg_in": 0.8
+    },
+    "waybig": {
+      "vn": "Way Big",
+      "col": [
+        235,
+        235,
+        255
+      ],
+      "spd": 150,
+      "jump": 480,
+      "size": [
+        100,
+        180
+      ],
+      "dur": 16,
+      "dmg_in": 0.35
+    },
+    "alienx": {
+      "vn": "Alien X",
+      "col": [
+        255,
+        60,
+        90
+      ],
+      "spd": 240,
+      "jump": 680,
+      "size": [
+        46,
+        86
+      ],
+      "dur": 14,
+      "dmg_in": 0.0
+    }
+  },
+  "ABIL": {
+    "human": [
+      "Súng blaster",
+      "Đấm",
+      "Khiên năng lượng",
+      "Radar quét",
+      "Lướt né"
+    ],
+    "swampfire": [
+      "Cầu lửa",
+      "Đấm lửa",
+      "Tái sinh (hồi máu)",
+      "Roi dây leo",
+      "Sóng lửa"
+    ],
+    "humungousaur": [
+      "Ném đá",
+      "Đấm nghiền",
+      "Giáp dày",
+      "Cuồng nộ (to hơn)",
+      "Húc tới"
+    ],
+    "bigchill": [
+      "Mảnh băng",
+      "Vuốt băng",
+      "Xuyên vật thể",
+      "Hơi thở băng",
+      "Lao bay"
+    ],
+    "feedback": [
+      "Tia điện lan",
+      "Đấm điện",
+      "Hấp thụ đạn",
+      "Xả điện",
+      "Giật lao tới"
+    ],
+    "waybig": [
+      "Tia vũ trụ",
+      "Giậm chân",
+      "Tường vũ trụ",
+      "Nổ vũ trụ",
+      "Quét tay"
+    ],
+    "alienx": [
+      "Đạn thực tại",
+      "Đấm thực tại",
+      "Bất khả xâm phạm",
+      "Ngưng đọng thời gian",
+      "Dịch chuyển"
+    ]
+  },
+  "GUARD": {
+    "human": "shield",
+    "swampfire": "regen",
+    "humungousaur": "armor",
+    "bigchill": "ghost",
+    "feedback": "absorb",
+    "waybig": "cosmic",
+    "alienx": "godguard"
+  },
+  "PRIMARY": {
+    "human": {
+      "cd": 0.22,
+      "dmg": 1,
+      "speed": 640,
+      "r": 5,
+      "col": [
+        120,
+        255,
+        200
+      ]
+    },
+    "swampfire": {
+      "cd": 0.32,
+      "dmg": 2,
+      "speed": 520,
+      "r": 8,
+      "col": [
+        255,
+        150,
+        40
+      ],
+      "burn": true
+    },
+    "humungousaur": {
+      "cd": 0.75,
+      "dmg": 5,
+      "speed": 430,
+      "r": 14,
+      "col": [
+        160,
+        140,
+        120
+      ],
+      "grav": 500,
+      "heavy": true
+    },
+    "bigchill": {
+      "cd": 0.25,
+      "dmg": 1,
+      "speed": 650,
+      "r": 6,
+      "col": [
+        170,
+        235,
+        255
+      ],
+      "freeze": 1.5
+    },
+    "feedback": {
+      "cd": 0.28,
+      "dmg": 2,
+      "speed": 700,
+      "r": 7,
+      "col": [
+        255,
+        255,
+        90
+      ],
+      "chain": true
+    },
+    "waybig": {
+      "cd": 0.12,
+      "dmg": 2,
+      "speed": 900,
+      "r": 10,
+      "col": [
+        255,
+        255,
+        255
+      ],
+      "pierce": true
+    },
+    "alienx": {
+      "cd": 0.18,
+      "dmg": 4,
+      "speed": 800,
+      "r": 9,
+      "col": [
+        255,
+        70,
+        90
+      ],
+      "pierce": true,
+      "heavy": true
+    }
+  },
+  "MELEE": {
+    "human": [
+      60,
+      2,
+      0.45,
+      0,
+      false,
+      false,
+      0,
+      false
+    ],
+    "swampfire": [
+      85,
+      3,
+      0.5,
+      0,
+      false,
+      true,
+      0,
+      false
+    ],
+    "humungousaur": [
+      140,
+      6,
+      0.7,
+      8,
+      true,
+      false,
+      0,
+      false
+    ],
+    "bigchill": [
+      75,
+      2,
+      0.4,
+      0,
+      false,
+      false,
+      1.5,
+      false
+    ],
+    "feedback": [
+      85,
+      3,
+      0.45,
+      0,
+      false,
+      false,
+      0,
+      true
+    ],
+    "waybig": [
+      210,
+      8,
+      0.8,
+      14,
+      true,
+      false,
+      0,
+      false
+    ],
+    "alienx": [
+      150,
+      6,
+      0.4,
+      6,
+      true,
+      false,
+      0,
+      false
+    ]
+  },
+  "ESPEC": {
+    "walker": {
+      "w": 34,
+      "h": 58,
+      "hp": 3,
+      "spd": 75,
+      "col": [
+        190,
+        80,
+        200
+      ],
+      "en": 10
+    },
+    "flyer": {
+      "w": 38,
+      "h": 26,
+      "hp": 2,
+      "spd": 110,
+      "col": [
+        230,
+        120,
+        70
+      ],
+      "en": 8
+    },
+    "stealth": {
+      "w": 34,
+      "h": 58,
+      "hp": 3,
+      "spd": 95,
+      "col": [
+        120,
+        100,
+        200
+      ],
+      "en": 12
+    },
+    "brute": {
+      "w": 64,
+      "h": 84,
+      "hp": 10,
+      "spd": 50,
+      "col": [
+        200,
+        60,
+        60
+      ],
+      "en": 20
+    },
+    "boss": {
+      "w": 150,
+      "h": 190,
+      "hp": 80,
+      "spd": 60,
+      "col": [
+        255,
+        70,
+        110
+      ],
+      "en": 0
+    }
+  }
+}

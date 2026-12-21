@@ -1,0 +1,2737 @@
+{
+  "version": 4,
+  "frameIndexBase": 0,
+  "clips": {
+    "walker/idle": {
+      "sheet": "02_enemies/walker/walker_idle.png",
+      "frames": 4,
+      "columns": 2,
+      "cell": 320,
+      "fps": 6,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 230,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "walker/hit": {
+      "sheet": "02_enemies/walker/walker_hit.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 230,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "walker/move": {
+      "sheet": "02_enemies/walker/walker_move.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 230,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "walker/death": {
+      "sheet": "02_enemies/walker/walker_death.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 230,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "flyer/idle": {
+      "sheet": "02_enemies/flyer/flyer_idle.png",
+      "frames": 4,
+      "columns": 2,
+      "cell": 320,
+      "fps": 6,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 172,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "flyer/hit": {
+      "sheet": "02_enemies/flyer/flyer_hit.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 172,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "flyer/move": {
+      "sheet": "02_enemies/flyer/flyer_move.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 172,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "flyer/death": {
+      "sheet": "02_enemies/flyer/flyer_death.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 172,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "brute/idle": {
+      "sheet": "02_enemies/brute/brute_idle.png",
+      "frames": 4,
+      "columns": 2,
+      "cell": 320,
+      "fps": 6,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 219,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "brute/hit": {
+      "sheet": "02_enemies/brute/brute_hit.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 219,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "brute/move": {
+      "sheet": "02_enemies/brute/brute_move.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 219,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "brute/death": {
+      "sheet": "02_enemies/brute/brute_death.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 219,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "stealth/idle": {
+      "sheet": "02_enemies/stealth/stealth_idle.png",
+      "frames": 4,
+      "columns": 2,
+      "cell": 320,
+      "fps": 6,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 213,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "stealth/hit": {
+      "sheet": "02_enemies/stealth/stealth_hit.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 213,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "stealth/move": {
+      "sheet": "02_enemies/stealth/stealth_move.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 213,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "stealth/death": {
+      "sheet": "02_enemies/stealth/stealth_death.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 213,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "boss/idle": {
+      "sheet": "02_enemies/boss/boss_idle.png",
+      "frames": 4,
+      "columns": 2,
+      "cell": 320,
+      "fps": 6,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 237,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "boss/hit": {
+      "sheet": "02_enemies/boss/boss_hit.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 237,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "boss/move": {
+      "sheet": "02_enemies/boss/boss_move.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 237,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "boss/death": {
+      "sheet": "02_enemies/boss/boss_death.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        296
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 237,
+      "face": -1,
+      "kind": "enemy",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "crew/idle": {
+      "sheet": "04_rescue/crew_idle.png",
+      "frames": 4,
+      "columns": 2,
+      "cell": 448,
+      "fps": 6,
+      "anchor": [
+        224,
+        424
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 300,
+      "face": 1,
+      "kind": "npc",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "crew/run": {
+      "sheet": "04_rescue/crew_run.png",
+      "frames": 8,
+      "columns": 4,
+      "cell": 448,
+      "fps": 12,
+      "anchor": [
+        224,
+        424
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 300,
+      "face": 1,
+      "kind": "npc",
+      "event": null,
+      "source": "v3",
+      "pivot": "feet"
+    },
+    "boss/summon": {
+      "sheet": "02_enemies/boss/boss_summon.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 400,
+      "fps": 12,
+      "anchor": [
+        200,
+        381
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "ref_height": 236,
+      "face": -1,
+      "kind": "enemy",
+      "event": "summon",
+      "source": "v3",
+      "audio": "audio/boss_summon.wav",
+      "pivot": "feet"
+    },
+    "boss/lunge": {
+      "sheet": "02_enemies/boss/boss_lunge.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 400,
+      "fps": 12,
+      "anchor": [
+        200,
+        381
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "ref_height": 236,
+      "face": -1,
+      "kind": "enemy",
+      "event": "lunge",
+      "source": "v3",
+      "audio": "audio/boss_lunge.wav",
+      "pivot": "feet"
+    },
+    "fx/human_shoot": {
+      "sheet": "08_effects/human/human_shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/human_melee": {
+      "sheet": "08_effects/human/human_melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/human_guard": {
+      "sheet": "08_effects/human/human_guard.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/human_special": {
+      "sheet": "08_effects/human/human_special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/human_dash": {
+      "sheet": "08_effects/human/human_dash.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/swampfire_shoot": {
+      "sheet": "08_effects/swampfire/swampfire_shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/swampfire_melee": {
+      "sheet": "08_effects/swampfire/swampfire_melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/swampfire_guard": {
+      "sheet": "08_effects/swampfire/swampfire_guard.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/swampfire_special": {
+      "sheet": "08_effects/swampfire/swampfire_special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/swampfire_dash": {
+      "sheet": "08_effects/swampfire/swampfire_dash.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/humungousaur_shoot": {
+      "sheet": "08_effects/humungousaur/humungousaur_shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/humungousaur_melee": {
+      "sheet": "08_effects/humungousaur/humungousaur_melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/humungousaur_guard": {
+      "sheet": "08_effects/humungousaur/humungousaur_guard.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/humungousaur_special": {
+      "sheet": "08_effects/humungousaur/humungousaur_special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/humungousaur_dash": {
+      "sheet": "08_effects/humungousaur/humungousaur_dash.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/bigchill_shoot": {
+      "sheet": "08_effects/bigchill/bigchill_shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/bigchill_melee": {
+      "sheet": "08_effects/bigchill/bigchill_melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/bigchill_guard": {
+      "sheet": "08_effects/bigchill/bigchill_guard.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/bigchill_special": {
+      "sheet": "08_effects/bigchill/bigchill_special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/bigchill_dash": {
+      "sheet": "08_effects/bigchill/bigchill_dash.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/feedback_shoot": {
+      "sheet": "08_effects/feedback/feedback_shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/feedback_melee": {
+      "sheet": "08_effects/feedback/feedback_melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/feedback_guard": {
+      "sheet": "08_effects/feedback/feedback_guard.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/feedback_special": {
+      "sheet": "08_effects/feedback/feedback_special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/feedback_dash": {
+      "sheet": "08_effects/feedback/feedback_dash.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/waybig_shoot": {
+      "sheet": "08_effects/waybig/waybig_shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/waybig_melee": {
+      "sheet": "08_effects/waybig/waybig_melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/waybig_guard": {
+      "sheet": "08_effects/waybig/waybig_guard.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/waybig_special": {
+      "sheet": "08_effects/waybig/waybig_special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/waybig_dash": {
+      "sheet": "08_effects/waybig/waybig_dash.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/alienx_shoot": {
+      "sheet": "08_effects/alienx/alienx_shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/alienx_melee": {
+      "sheet": "08_effects/alienx/alienx_melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/alienx_guard": {
+      "sheet": "08_effects/alienx/alienx_guard.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": true,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/alienx_special": {
+      "sheet": "08_effects/alienx/alienx_special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/alienx_dash": {
+      "sheet": "08_effects/alienx/alienx_dash.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 256,
+      "fps": 16,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "fx/impact": {
+      "sheet": "05_objects/impact.png",
+      "frames": 4,
+      "columns": 2,
+      "cell": 256,
+      "fps": 20,
+      "anchor": [
+        128,
+        128
+      ],
+      "loop": false,
+      "event_frame": null,
+      "ref_height": 256,
+      "face": 1,
+      "kind": "effect",
+      "event": null,
+      "source": "v3",
+      "pivot": "center"
+    },
+    "human/idle": {
+      "sheet": "players/human/idle.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 3,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 187,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "human/jump": {
+      "sheet": "players/human/jump.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 5,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 187,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "human/hit": {
+      "sheet": "players/human/hit.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 187,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "human/move": {
+      "sheet": "players/human/move.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 12,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 187,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "human/shoot": {
+      "sheet": "players/human/shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 18,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "shoot",
+      "ref_height": 187,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Súng blaster",
+      "effect": "fx/human_shoot",
+      "icon": "07_icons/human/shoot.png",
+      "audio": "audio/human_shoot.wav",
+      "pivot": "feet"
+    },
+    "human/melee": {
+      "sheet": "players/human/melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "melee",
+      "ref_height": 187,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Đấm",
+      "effect": "fx/human_melee",
+      "icon": "07_icons/human/melee.png",
+      "audio": "audio/human_melee.wav",
+      "pivot": "feet"
+    },
+    "human/special": {
+      "sheet": "players/human/special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "special",
+      "ref_height": 187,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Radar quét",
+      "effect": "fx/human_special",
+      "icon": "07_icons/human/special.png",
+      "audio": "audio/human_special.wav",
+      "pivot": "feet"
+    },
+    "human/guard": {
+      "sheet": "players/human/guard.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 7,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 0,
+      "event": "guard",
+      "ref_height": 187,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Khiên năng lượng",
+      "effect": "fx/human_guard",
+      "icon": "07_icons/human/guard.png",
+      "audio": "audio/human_guard.wav",
+      "pivot": "feet"
+    },
+    "human/dash": {
+      "sheet": "players/human/dash.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 1,
+      "event": "dash",
+      "ref_height": 187,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Lướt né",
+      "effect": "fx/human_dash",
+      "icon": "07_icons/human/dash.png",
+      "audio": "audio/human_dash.wav",
+      "pivot": "feet"
+    },
+    "swampfire/idle": {
+      "sheet": "players/swampfire/idle.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 3,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 196,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "swampfire/jump": {
+      "sheet": "players/swampfire/jump.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 5,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 196,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "swampfire/hit": {
+      "sheet": "players/swampfire/hit.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 196,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "swampfire/move": {
+      "sheet": "players/swampfire/move.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 12,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 196,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "swampfire/shoot": {
+      "sheet": "players/swampfire/shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 18,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "shoot",
+      "ref_height": 196,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Cầu lửa",
+      "effect": "fx/swampfire_shoot",
+      "icon": "07_icons/swampfire/shoot.png",
+      "audio": "audio/swampfire_shoot.wav",
+      "pivot": "feet"
+    },
+    "swampfire/melee": {
+      "sheet": "players/swampfire/melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "melee",
+      "ref_height": 196,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Đấm lửa",
+      "effect": "fx/swampfire_melee",
+      "icon": "07_icons/swampfire/melee.png",
+      "audio": "audio/swampfire_melee.wav",
+      "pivot": "feet"
+    },
+    "swampfire/special": {
+      "sheet": "players/swampfire/special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "special",
+      "ref_height": 196,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Roi dây leo",
+      "effect": "fx/swampfire_special",
+      "icon": "07_icons/swampfire/special.png",
+      "audio": "audio/swampfire_special.wav",
+      "pivot": "feet"
+    },
+    "swampfire/guard": {
+      "sheet": "players/swampfire/guard.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 7,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 0,
+      "event": "guard",
+      "ref_height": 196,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Tái sinh (hồi máu)",
+      "effect": "fx/swampfire_guard",
+      "icon": "07_icons/swampfire/guard.png",
+      "audio": "audio/swampfire_guard.wav",
+      "pivot": "feet"
+    },
+    "swampfire/dash": {
+      "sheet": "players/swampfire/dash.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 1,
+      "event": "dash",
+      "ref_height": 196,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Sóng lửa",
+      "effect": "fx/swampfire_dash",
+      "icon": "07_icons/swampfire/dash.png",
+      "audio": "audio/swampfire_dash.wav",
+      "pivot": "feet"
+    },
+    "humungousaur/idle": {
+      "sheet": "players/humungousaur/idle.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 3,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 194,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "humungousaur/jump": {
+      "sheet": "players/humungousaur/jump.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 5,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 194,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "humungousaur/hit": {
+      "sheet": "players/humungousaur/hit.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 194,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "humungousaur/move": {
+      "sheet": "players/humungousaur/move.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 12,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 194,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "humungousaur/shoot": {
+      "sheet": "players/humungousaur/shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 18,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "shoot",
+      "ref_height": 194,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Ném đá",
+      "effect": "fx/humungousaur_shoot",
+      "icon": "07_icons/humungousaur/shoot.png",
+      "audio": "audio/humungousaur_shoot.wav",
+      "pivot": "feet"
+    },
+    "humungousaur/melee": {
+      "sheet": "players/humungousaur/melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "melee",
+      "ref_height": 194,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Đấm nghiền",
+      "effect": "fx/humungousaur_melee",
+      "icon": "07_icons/humungousaur/melee.png",
+      "audio": "audio/humungousaur_melee.wav",
+      "pivot": "feet"
+    },
+    "humungousaur/special": {
+      "sheet": "players/humungousaur/special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "special",
+      "ref_height": 194,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Cuồng nộ (to hơn)",
+      "effect": "fx/humungousaur_special",
+      "icon": "07_icons/humungousaur/special.png",
+      "audio": "audio/humungousaur_special.wav",
+      "pivot": "feet"
+    },
+    "humungousaur/guard": {
+      "sheet": "players/humungousaur/guard.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 7,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 0,
+      "event": "guard",
+      "ref_height": 194,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Giáp dày",
+      "effect": "fx/humungousaur_guard",
+      "icon": "07_icons/humungousaur/guard.png",
+      "audio": "audio/humungousaur_guard.wav",
+      "pivot": "feet"
+    },
+    "humungousaur/dash": {
+      "sheet": "players/humungousaur/dash.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 1,
+      "event": "dash",
+      "ref_height": 194,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Húc tới",
+      "effect": "fx/humungousaur_dash",
+      "icon": "07_icons/humungousaur/dash.png",
+      "audio": "audio/humungousaur_dash.wav",
+      "pivot": "feet"
+    },
+    "bigchill/idle": {
+      "sheet": "players/bigchill/idle.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 3,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 191,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "center"
+    },
+    "bigchill/jump": {
+      "sheet": "players/bigchill/jump.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 5,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 191,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "center"
+    },
+    "bigchill/hit": {
+      "sheet": "players/bigchill/hit.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 191,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "center"
+    },
+    "bigchill/move": {
+      "sheet": "players/bigchill/move.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 12,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 191,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "center"
+    },
+    "bigchill/shoot": {
+      "sheet": "players/bigchill/shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 18,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "shoot",
+      "ref_height": 191,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Mảnh băng",
+      "effect": "fx/bigchill_shoot",
+      "icon": "07_icons/bigchill/shoot.png",
+      "audio": "audio/bigchill_shoot.wav",
+      "pivot": "center"
+    },
+    "bigchill/melee": {
+      "sheet": "players/bigchill/melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": false,
+      "event_frame": 4,
+      "event": "melee",
+      "ref_height": 191,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Vuốt băng",
+      "effect": "fx/bigchill_melee",
+      "icon": "07_icons/bigchill/melee.png",
+      "audio": "audio/bigchill_melee.wav",
+      "pivot": "center"
+    },
+    "bigchill/special": {
+      "sheet": "players/bigchill/special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "special",
+      "ref_height": 191,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Hơi thở băng",
+      "effect": "fx/bigchill_special",
+      "icon": "07_icons/bigchill/special.png",
+      "audio": "audio/bigchill_special.wav",
+      "pivot": "center"
+    },
+    "bigchill/guard": {
+      "sheet": "players/bigchill/guard.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 7,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": false,
+      "event_frame": 0,
+      "event": "guard",
+      "ref_height": 191,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Xuyên vật thể",
+      "effect": "fx/bigchill_guard",
+      "icon": "07_icons/bigchill/guard.png",
+      "audio": "audio/bigchill_guard.wav",
+      "pivot": "center"
+    },
+    "bigchill/dash": {
+      "sheet": "players/bigchill/dash.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": false,
+      "event_frame": 1,
+      "event": "dash",
+      "ref_height": 191,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Lao bay",
+      "effect": "fx/bigchill_dash",
+      "icon": "07_icons/bigchill/dash.png",
+      "audio": "audio/bigchill_dash.wav",
+      "pivot": "center"
+    },
+    "feedback/idle": {
+      "sheet": "players/feedback/idle.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 3,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 192,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "feedback/jump": {
+      "sheet": "players/feedback/jump.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 5,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 192,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "feedback/hit": {
+      "sheet": "players/feedback/hit.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 192,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "feedback/move": {
+      "sheet": "players/feedback/move.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 12,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 192,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "feedback/shoot": {
+      "sheet": "players/feedback/shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 18,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "shoot",
+      "ref_height": 192,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Tia điện lan",
+      "effect": "fx/feedback_shoot",
+      "icon": "07_icons/feedback/shoot.png",
+      "audio": "audio/feedback_shoot.wav",
+      "pivot": "feet"
+    },
+    "feedback/melee": {
+      "sheet": "players/feedback/melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "melee",
+      "ref_height": 192,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Đấm điện",
+      "effect": "fx/feedback_melee",
+      "icon": "07_icons/feedback/melee.png",
+      "audio": "audio/feedback_melee.wav",
+      "pivot": "feet"
+    },
+    "feedback/special": {
+      "sheet": "players/feedback/special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "special",
+      "ref_height": 192,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Xả điện",
+      "effect": "fx/feedback_special",
+      "icon": "07_icons/feedback/special.png",
+      "audio": "audio/feedback_special.wav",
+      "pivot": "feet"
+    },
+    "feedback/guard": {
+      "sheet": "players/feedback/guard.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 7,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 0,
+      "event": "guard",
+      "ref_height": 192,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Hấp thụ đạn",
+      "effect": "fx/feedback_guard",
+      "icon": "07_icons/feedback/guard.png",
+      "audio": "audio/feedback_guard.wav",
+      "pivot": "feet"
+    },
+    "feedback/dash": {
+      "sheet": "players/feedback/dash.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 1,
+      "event": "dash",
+      "ref_height": 192,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Giật lao tới",
+      "effect": "fx/feedback_dash",
+      "icon": "07_icons/feedback/dash.png",
+      "audio": "audio/feedback_dash.wav",
+      "pivot": "feet"
+    },
+    "waybig/idle": {
+      "sheet": "players/waybig/idle.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 3,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 210,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "waybig/jump": {
+      "sheet": "players/waybig/jump.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 5,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 210,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "waybig/hit": {
+      "sheet": "players/waybig/hit.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 210,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "waybig/move": {
+      "sheet": "players/waybig/move.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 12,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 210,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "waybig/shoot": {
+      "sheet": "players/waybig/shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 18,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "shoot",
+      "ref_height": 210,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Tia vũ trụ",
+      "effect": "fx/waybig_shoot",
+      "icon": "07_icons/waybig/shoot.png",
+      "audio": "audio/waybig_shoot.wav",
+      "pivot": "feet"
+    },
+    "waybig/melee": {
+      "sheet": "players/waybig/melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 12,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "melee",
+      "ref_height": 195,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Giậm chân",
+      "effect": "fx/waybig_melee",
+      "icon": "07_icons/waybig/melee.png",
+      "audio": "audio/waybig_melee.wav",
+      "pivot": "feet"
+    },
+    "waybig/special": {
+      "sheet": "players/waybig/special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "special",
+      "ref_height": 210,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Nổ vũ trụ",
+      "effect": "fx/waybig_special",
+      "icon": "07_icons/waybig/special.png",
+      "audio": "audio/waybig_special.wav",
+      "pivot": "feet"
+    },
+    "waybig/guard": {
+      "sheet": "players/waybig/guard.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 7,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 0,
+      "event": "guard",
+      "ref_height": 210,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Tường vũ trụ",
+      "effect": "fx/waybig_guard",
+      "icon": "07_icons/waybig/guard.png",
+      "audio": "audio/waybig_guard.wav",
+      "pivot": "feet"
+    },
+    "waybig/dash": {
+      "sheet": "players/waybig/dash.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "dash",
+      "ref_height": 195,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Quét tay",
+      "effect": "fx/waybig_dash",
+      "icon": "07_icons/waybig/dash.png",
+      "audio": "audio/waybig_dash.wav",
+      "pivot": "feet"
+    },
+    "alienx/idle": {
+      "sheet": "players/alienx/idle.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 3,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 182,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "alienx/jump": {
+      "sheet": "players/alienx/jump.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 5,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 182,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "alienx/hit": {
+      "sheet": "players/alienx/hit.png",
+      "frames": 2,
+      "columns": 2,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 182,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "alienx/move": {
+      "sheet": "players/alienx/move.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 12,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": true,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 182,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "alienx/shoot": {
+      "sheet": "players/alienx/shoot.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 18,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "shoot",
+      "ref_height": 182,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Đạn thực tại",
+      "effect": "fx/alienx_shoot",
+      "icon": "07_icons/alienx/shoot.png",
+      "audio": "audio/alienx_shoot.wav",
+      "pivot": "feet"
+    },
+    "alienx/melee": {
+      "sheet": "players/alienx/melee.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 4,
+      "event": "melee",
+      "ref_height": 182,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Đấm thực tại",
+      "effect": "fx/alienx_melee",
+      "icon": "07_icons/alienx/melee.png",
+      "audio": "audio/alienx_melee.wav",
+      "pivot": "feet"
+    },
+    "alienx/special": {
+      "sheet": "players/alienx/special.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "special",
+      "ref_height": 182,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Ngưng đọng thời gian",
+      "effect": "fx/alienx_special",
+      "icon": "07_icons/alienx/special.png",
+      "audio": "audio/alienx_special.wav",
+      "pivot": "feet"
+    },
+    "alienx/guard": {
+      "sheet": "players/alienx/guard.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 7,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 0,
+      "event": "guard",
+      "ref_height": 182,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Bất khả xâm phạm",
+      "effect": "fx/alienx_guard",
+      "icon": "07_icons/alienx/guard.png",
+      "audio": "audio/alienx_guard.wav",
+      "pivot": "feet"
+    },
+    "alienx/dash": {
+      "sheet": "players/alienx/dash.png",
+      "frames": 3,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 1,
+      "event": "dash",
+      "ref_height": 182,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "label": "Dịch chuyển",
+      "effect": "fx/alienx_dash",
+      "icon": "07_icons/alienx/dash.png",
+      "audio": "audio/alienx_dash.wav",
+      "pivot": "feet"
+    },
+    "walker/attack": {
+      "sheet": "02_enemies/walker/walker_attack.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 12,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "shot",
+      "ref_height": 207,
+      "face": -1,
+      "kind": "enemy",
+      "source": "v4",
+      "audio": "audio/walker_attack.wav",
+      "pivot": "feet"
+    },
+    "flyer/attack": {
+      "sheet": "02_enemies/flyer/flyer_attack.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "shot",
+      "ref_height": 155,
+      "face": -1,
+      "kind": "enemy",
+      "source": "v4",
+      "audio": "audio/flyer_attack.wav",
+      "pivot": "center"
+    },
+    "stealth/attack": {
+      "sheet": "02_enemies/stealth/stealth_attack.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 14,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "shot",
+      "ref_height": 198,
+      "face": -1,
+      "kind": "enemy",
+      "source": "v4",
+      "audio": "audio/stealth_attack.wav",
+      "pivot": "feet"
+    },
+    "brute/attack": {
+      "sheet": "02_enemies/brute/brute_attack.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 4,
+      "event": "contact",
+      "ref_height": 183,
+      "face": -1,
+      "kind": "enemy",
+      "source": "v4",
+      "audio": "audio/brute_attack.wav",
+      "pivot": "feet"
+    },
+    "boss/attack": {
+      "sheet": "02_enemies/boss/boss_attack.png",
+      "frames": 6,
+      "columns": 3,
+      "cell": 320,
+      "fps": 10,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": 3,
+      "event": "triple_shot",
+      "ref_height": 251,
+      "face": -1,
+      "kind": "enemy",
+      "source": "v4",
+      "audio": "audio/boss_attack.wav",
+      "pivot": "feet"
+    },
+    "human/death": {
+      "sheet": "players/human/death.png",
+      "frames": 8,
+      "columns": 4,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 187,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "swampfire/death": {
+      "sheet": "players/swampfire/death.png",
+      "frames": 8,
+      "columns": 4,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 196,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "humungousaur/death": {
+      "sheet": "players/humungousaur/death.png",
+      "frames": 8,
+      "columns": 4,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 194,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "bigchill/death": {
+      "sheet": "players/bigchill/death.png",
+      "frames": 8,
+      "columns": 4,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        160
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 191,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "center"
+    },
+    "feedback/death": {
+      "sheet": "players/feedback/death.png",
+      "frames": 8,
+      "columns": 4,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 192,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "waybig/death": {
+      "sheet": "players/waybig/death.png",
+      "frames": 8,
+      "columns": 4,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 210,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "alienx/death": {
+      "sheet": "players/alienx/death.png",
+      "frames": 8,
+      "columns": 4,
+      "cell": 320,
+      "fps": 11,
+      "anchor": [
+        160,
+        284
+      ],
+      "loop": false,
+      "event_frame": null,
+      "event": null,
+      "ref_height": 182,
+      "face": 1,
+      "kind": "player",
+      "source": "v4",
+      "pivot": "feet"
+    },
+    "fx/transform": {
+      "kind": "effect",
+      "face": 1,
+      "ref_height": 256,
+      "pivot": "center",
+      "anchor": [
+        128,
+        128
+      ],
+      "sheet": "08_effects/transform.png",
+      "frames": 8,
+      "columns": 4,
+      "cell": 256,
+      "loop": false,
+      "fps": 11,
+      "event": null,
+      "event_frame": null,
+      "source": "v4"
+    }
+  }
+}

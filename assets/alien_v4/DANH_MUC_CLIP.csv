@@ -1,0 +1,137 @@
+﻿Key,Loại,Tên,File,Số khung,FPS,Khung phát (từ 1),Event,Chiều cao mẫu,Neo X,Neo Y,Hướng,VFX,Audio
+walker/idle,enemy,,02_enemies/walker/walker_idle.png,4,6,,,230,160,296,-1,,
+walker/hit,enemy,,02_enemies/walker/walker_hit.png,2,14,,,230,160,296,-1,,
+walker/move,enemy,,02_enemies/walker/walker_move.png,6,11,,,230,160,296,-1,,
+walker/death,enemy,,02_enemies/walker/walker_death.png,6,10,,,230,160,296,-1,,
+flyer/idle,enemy,,02_enemies/flyer/flyer_idle.png,4,6,,,172,160,160,-1,,
+flyer/hit,enemy,,02_enemies/flyer/flyer_hit.png,2,14,,,172,160,160,-1,,
+flyer/move,enemy,,02_enemies/flyer/flyer_move.png,6,11,,,172,160,160,-1,,
+flyer/death,enemy,,02_enemies/flyer/flyer_death.png,6,10,,,172,160,160,-1,,
+brute/idle,enemy,,02_enemies/brute/brute_idle.png,4,6,,,219,160,296,-1,,
+brute/hit,enemy,,02_enemies/brute/brute_hit.png,2,14,,,219,160,296,-1,,
+brute/move,enemy,,02_enemies/brute/brute_move.png,6,11,,,219,160,296,-1,,
+brute/death,enemy,,02_enemies/brute/brute_death.png,6,10,,,219,160,296,-1,,
+stealth/idle,enemy,,02_enemies/stealth/stealth_idle.png,4,6,,,213,160,296,-1,,
+stealth/hit,enemy,,02_enemies/stealth/stealth_hit.png,2,14,,,213,160,296,-1,,
+stealth/move,enemy,,02_enemies/stealth/stealth_move.png,6,11,,,213,160,296,-1,,
+stealth/death,enemy,,02_enemies/stealth/stealth_death.png,6,10,,,213,160,296,-1,,
+boss/idle,enemy,,02_enemies/boss/boss_idle.png,4,6,,,237,160,296,-1,,
+boss/hit,enemy,,02_enemies/boss/boss_hit.png,2,14,,,237,160,296,-1,,
+boss/move,enemy,,02_enemies/boss/boss_move.png,6,11,,,237,160,296,-1,,
+boss/death,enemy,,02_enemies/boss/boss_death.png,6,10,,,237,160,296,-1,,
+crew/idle,npc,,04_rescue/crew_idle.png,4,6,,,300,224,424,1,,
+crew/run,npc,,04_rescue/crew_run.png,8,12,,,300,224,424,1,,
+boss/summon,enemy,,02_enemies/boss/boss_summon.png,6,12,4,summon,236,200,381,-1,,audio/boss_summon.wav
+boss/lunge,enemy,,02_enemies/boss/boss_lunge.png,6,12,4,lunge,236,200,381,-1,,audio/boss_lunge.wav
+fx/human_shoot,effect,,08_effects/human/human_shoot.png,6,16,,,256,128,128,1,,
+fx/human_melee,effect,,08_effects/human/human_melee.png,6,16,,,256,128,128,1,,
+fx/human_guard,effect,,08_effects/human/human_guard.png,6,16,,,256,128,128,1,,
+fx/human_special,effect,,08_effects/human/human_special.png,6,16,,,256,128,128,1,,
+fx/human_dash,effect,,08_effects/human/human_dash.png,6,16,,,256,128,128,1,,
+fx/swampfire_shoot,effect,,08_effects/swampfire/swampfire_shoot.png,6,16,,,256,128,128,1,,
+fx/swampfire_melee,effect,,08_effects/swampfire/swampfire_melee.png,6,16,,,256,128,128,1,,
+fx/swampfire_guard,effect,,08_effects/swampfire/swampfire_guard.png,6,16,,,256,128,128,1,,
+fx/swampfire_special,effect,,08_effects/swampfire/swampfire_special.png,6,16,,,256,128,128,1,,
+fx/swampfire_dash,effect,,08_effects/swampfire/swampfire_dash.png,6,16,,,256,128,128,1,,
+fx/humungousaur_shoot,effect,,08_effects/humungousaur/humungousaur_shoot.png,6,16,,,256,128,128,1,,
+fx/humungousaur_melee,effect,,08_effects/humungousaur/humungousaur_melee.png,6,16,,,256,128,128,1,,
+fx/humungousaur_guard,effect,,08_effects/humungousaur/humungousaur_guard.png,6,16,,,256,128,128,1,,
+fx/humungousaur_special,effect,,08_effects/humungousaur/humungousaur_special.png,6,16,,,256,128,128,1,,
+fx/humungousaur_dash,effect,,08_effects/humungousaur/humungousaur_dash.png,6,16,,,256,128,128,1,,
+fx/bigchill_shoot,effect,,08_effects/bigchill/bigchill_shoot.png,6,16,,,256,128,128,1,,
+fx/bigchill_melee,effect,,08_effects/bigchill/bigchill_melee.png,6,16,,,256,128,128,1,,
+fx/bigchill_guard,effect,,08_effects/bigchill/bigchill_guard.png,6,16,,,256,128,128,1,,
+fx/bigchill_special,effect,,08_effects/bigchill/bigchill_special.png,6,16,,,256,128,128,1,,
+fx/bigchill_dash,effect,,08_effects/bigchill/bigchill_dash.png,6,16,,,256,128,128,1,,
+fx/feedback_shoot,effect,,08_effects/feedback/feedback_shoot.png,6,16,,,256,128,128,1,,
+fx/feedback_melee,effect,,08_effects/feedback/feedback_melee.png,6,16,,,256,128,128,1,,
+fx/feedback_guard,effect,,08_effects/feedback/feedback_guard.png,6,16,,,256,128,128,1,,
+fx/feedback_special,effect,,08_effects/feedback/feedback_special.png,6,16,,,256,128,128,1,,
+fx/feedback_dash,effect,,08_effects/feedback/feedback_dash.png,6,16,,,256,128,128,1,,
+fx/waybig_shoot,effect,,08_effects/waybig/waybig_shoot.png,6,16,,,256,128,128,1,,
+fx/waybig_melee,effect,,08_effects/waybig/waybig_melee.png,6,16,,,256,128,128,1,,
+fx/waybig_guard,effect,,08_effects/waybig/waybig_guard.png,6,16,,,256,128,128,1,,
+fx/waybig_special,effect,,08_effects/waybig/waybig_special.png,6,16,,,256,128,128,1,,
+fx/waybig_dash,effect,,08_effects/waybig/waybig_dash.png,6,16,,,256,128,128,1,,
+fx/alienx_shoot,effect,,08_effects/alienx/alienx_shoot.png,6,16,,,256,128,128,1,,
+fx/alienx_melee,effect,,08_effects/alienx/alienx_melee.png,6,16,,,256,128,128,1,,
+fx/alienx_guard,effect,,08_effects/alienx/alienx_guard.png,6,16,,,256,128,128,1,,
+fx/alienx_special,effect,,08_effects/alienx/alienx_special.png,6,16,,,256,128,128,1,,
+fx/alienx_dash,effect,,08_effects/alienx/alienx_dash.png,6,16,,,256,128,128,1,,
+fx/impact,effect,,05_objects/impact.png,4,20,,,256,128,128,1,,
+human/idle,player,,players/human/idle.png,2,3,,,187,160,284,1,,
+human/jump,player,,players/human/jump.png,2,5,,,187,160,284,1,,
+human/hit,player,,players/human/hit.png,2,10,,,187,160,284,1,,
+human/move,player,,players/human/move.png,6,12,,,187,160,284,1,,
+human/shoot,player,Súng blaster,players/human/shoot.png,6,18,4,shoot,187,160,284,1,fx/human_shoot,audio/human_shoot.wav
+human/melee,player,Đấm,players/human/melee.png,6,14,4,melee,187,160,284,1,fx/human_melee,audio/human_melee.wav
+human/special,player,Radar quét,players/human/special.png,6,11,4,special,187,160,284,1,fx/human_special,audio/human_special.wav
+human/guard,player,Khiên năng lượng,players/human/guard.png,3,7,1,guard,187,160,284,1,fx/human_guard,audio/human_guard.wav
+human/dash,player,Lướt né,players/human/dash.png,3,14,2,dash,187,160,284,1,fx/human_dash,audio/human_dash.wav
+swampfire/idle,player,,players/swampfire/idle.png,2,3,,,196,160,284,1,,
+swampfire/jump,player,,players/swampfire/jump.png,2,5,,,196,160,284,1,,
+swampfire/hit,player,,players/swampfire/hit.png,2,10,,,196,160,284,1,,
+swampfire/move,player,,players/swampfire/move.png,6,12,,,196,160,284,1,,
+swampfire/shoot,player,Cầu lửa,players/swampfire/shoot.png,6,18,4,shoot,196,160,284,1,fx/swampfire_shoot,audio/swampfire_shoot.wav
+swampfire/melee,player,Đấm lửa,players/swampfire/melee.png,6,14,4,melee,196,160,284,1,fx/swampfire_melee,audio/swampfire_melee.wav
+swampfire/special,player,Roi dây leo,players/swampfire/special.png,6,11,4,special,196,160,284,1,fx/swampfire_special,audio/swampfire_special.wav
+swampfire/guard,player,Tái sinh (hồi máu),players/swampfire/guard.png,3,7,1,guard,196,160,284,1,fx/swampfire_guard,audio/swampfire_guard.wav
+swampfire/dash,player,Sóng lửa,players/swampfire/dash.png,3,14,2,dash,196,160,284,1,fx/swampfire_dash,audio/swampfire_dash.wav
+humungousaur/idle,player,,players/humungousaur/idle.png,2,3,,,194,160,284,1,,
+humungousaur/jump,player,,players/humungousaur/jump.png,2,5,,,194,160,284,1,,
+humungousaur/hit,player,,players/humungousaur/hit.png,2,10,,,194,160,284,1,,
+humungousaur/move,player,,players/humungousaur/move.png,6,12,,,194,160,284,1,,
+humungousaur/shoot,player,Ném đá,players/humungousaur/shoot.png,6,18,4,shoot,194,160,284,1,fx/humungousaur_shoot,audio/humungousaur_shoot.wav
+humungousaur/melee,player,Đấm nghiền,players/humungousaur/melee.png,6,14,4,melee,194,160,284,1,fx/humungousaur_melee,audio/humungousaur_melee.wav
+humungousaur/special,player,Cuồng nộ (to hơn),players/humungousaur/special.png,6,11,4,special,194,160,284,1,fx/humungousaur_special,audio/humungousaur_special.wav
+humungousaur/guard,player,Giáp dày,players/humungousaur/guard.png,3,7,1,guard,194,160,284,1,fx/humungousaur_guard,audio/humungousaur_guard.wav
+humungousaur/dash,player,Húc tới,players/humungousaur/dash.png,3,14,2,dash,194,160,284,1,fx/humungousaur_dash,audio/humungousaur_dash.wav
+bigchill/idle,player,,players/bigchill/idle.png,2,3,,,191,160,160,1,,
+bigchill/jump,player,,players/bigchill/jump.png,2,5,,,191,160,160,1,,
+bigchill/hit,player,,players/bigchill/hit.png,2,10,,,191,160,160,1,,
+bigchill/move,player,,players/bigchill/move.png,6,12,,,191,160,160,1,,
+bigchill/shoot,player,Mảnh băng,players/bigchill/shoot.png,6,18,4,shoot,191,160,160,1,fx/bigchill_shoot,audio/bigchill_shoot.wav
+bigchill/melee,player,Vuốt băng,players/bigchill/melee.png,6,14,5,melee,191,160,160,1,fx/bigchill_melee,audio/bigchill_melee.wav
+bigchill/special,player,Hơi thở băng,players/bigchill/special.png,6,11,4,special,191,160,160,1,fx/bigchill_special,audio/bigchill_special.wav
+bigchill/guard,player,Xuyên vật thể,players/bigchill/guard.png,3,7,1,guard,191,160,160,1,fx/bigchill_guard,audio/bigchill_guard.wav
+bigchill/dash,player,Lao bay,players/bigchill/dash.png,3,14,2,dash,191,160,160,1,fx/bigchill_dash,audio/bigchill_dash.wav
+feedback/idle,player,,players/feedback/idle.png,2,3,,,192,160,284,1,,
+feedback/jump,player,,players/feedback/jump.png,2,5,,,192,160,284,1,,
+feedback/hit,player,,players/feedback/hit.png,2,10,,,192,160,284,1,,
+feedback/move,player,,players/feedback/move.png,6,12,,,192,160,284,1,,
+feedback/shoot,player,Tia điện lan,players/feedback/shoot.png,6,18,4,shoot,192,160,284,1,fx/feedback_shoot,audio/feedback_shoot.wav
+feedback/melee,player,Đấm điện,players/feedback/melee.png,6,14,4,melee,192,160,284,1,fx/feedback_melee,audio/feedback_melee.wav
+feedback/special,player,Xả điện,players/feedback/special.png,6,11,4,special,192,160,284,1,fx/feedback_special,audio/feedback_special.wav
+feedback/guard,player,Hấp thụ đạn,players/feedback/guard.png,3,7,1,guard,192,160,284,1,fx/feedback_guard,audio/feedback_guard.wav
+feedback/dash,player,Giật lao tới,players/feedback/dash.png,3,14,2,dash,192,160,284,1,fx/feedback_dash,audio/feedback_dash.wav
+waybig/idle,player,,players/waybig/idle.png,2,3,,,210,160,284,1,,
+waybig/jump,player,,players/waybig/jump.png,2,5,,,210,160,284,1,,
+waybig/hit,player,,players/waybig/hit.png,2,10,,,210,160,284,1,,
+waybig/move,player,,players/waybig/move.png,6,12,,,210,160,284,1,,
+waybig/shoot,player,Tia vũ trụ,players/waybig/shoot.png,6,18,4,shoot,210,160,284,1,fx/waybig_shoot,audio/waybig_shoot.wav
+waybig/melee,player,Giậm chân,players/waybig/melee.png,6,12,4,melee,195,160,284,1,fx/waybig_melee,audio/waybig_melee.wav
+waybig/special,player,Nổ vũ trụ,players/waybig/special.png,6,11,4,special,210,160,284,1,fx/waybig_special,audio/waybig_special.wav
+waybig/guard,player,Tường vũ trụ,players/waybig/guard.png,3,7,1,guard,210,160,284,1,fx/waybig_guard,audio/waybig_guard.wav
+waybig/dash,player,Quét tay,players/waybig/dash.png,6,14,4,dash,195,160,284,1,fx/waybig_dash,audio/waybig_dash.wav
+alienx/idle,player,,players/alienx/idle.png,2,3,,,182,160,284,1,,
+alienx/jump,player,,players/alienx/jump.png,2,5,,,182,160,284,1,,
+alienx/hit,player,,players/alienx/hit.png,2,10,,,182,160,284,1,,
+alienx/move,player,,players/alienx/move.png,6,12,,,182,160,284,1,,
+alienx/shoot,player,Đạn thực tại,players/alienx/shoot.png,6,18,4,shoot,182,160,284,1,fx/alienx_shoot,audio/alienx_shoot.wav
+alienx/melee,player,Đấm thực tại,players/alienx/melee.png,6,14,5,melee,182,160,284,1,fx/alienx_melee,audio/alienx_melee.wav
+alienx/special,player,Ngưng đọng thời gian,players/alienx/special.png,6,11,4,special,182,160,284,1,fx/alienx_special,audio/alienx_special.wav
+alienx/guard,player,Bất khả xâm phạm,players/alienx/guard.png,3,7,1,guard,182,160,284,1,fx/alienx_guard,audio/alienx_guard.wav
+alienx/dash,player,Dịch chuyển,players/alienx/dash.png,3,14,2,dash,182,160,284,1,fx/alienx_dash,audio/alienx_dash.wav
+walker/attack,enemy,,02_enemies/walker/walker_attack.png,6,12,4,shot,207,160,284,-1,,audio/walker_attack.wav
+flyer/attack,enemy,,02_enemies/flyer/flyer_attack.png,6,14,4,shot,155,160,160,-1,,audio/flyer_attack.wav
+stealth/attack,enemy,,02_enemies/stealth/stealth_attack.png,6,14,4,shot,198,160,284,-1,,audio/stealth_attack.wav
+brute/attack,enemy,,02_enemies/brute/brute_attack.png,6,10,5,contact,183,160,284,-1,,audio/brute_attack.wav
+boss/attack,enemy,,02_enemies/boss/boss_attack.png,6,10,4,triple_shot,251,160,284,-1,,audio/boss_attack.wav
+human/death,player,,players/human/death.png,8,11,,,187,160,284,1,,
+swampfire/death,player,,players/swampfire/death.png,8,11,,,196,160,284,1,,
+humungousaur/death,player,,players/humungousaur/death.png,8,11,,,194,160,284,1,,
+bigchill/death,player,,players/bigchill/death.png,8,11,,,191,160,160,1,,
+feedback/death,player,,players/feedback/death.png,8,11,,,192,160,284,1,,
+waybig/death,player,,players/waybig/death.png,8,11,,,210,160,284,1,,
+alienx/death,player,,players/alienx/death.png,8,11,,,182,160,284,1,,
+fx/transform,effect,,08_effects/transform.png,8,11,,,256,128,128,1,,

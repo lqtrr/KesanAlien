@@ -1,0 +1,92 @@
+{
+  "schema": "ke-san-alien.gesture-bindings.v1",
+  "source": "GestureKit_15_20261215_0244.zip",
+  "notes": "contexts gán theo ngữ cảnh. hand_profile là bảng gán mặc định. Trong game đổi tư thế sẽ hoán đổi hai dòng để tránh trùng.",
+  "contexts": {
+    "MENU": {
+      "left:hi": "open_journal",
+      "left:one": "navigate_previous",
+      "right:one": "navigate_next",
+      "ok": "confirm",
+      "right:pinch": "confirm",
+      "down_thumb": "cancel",
+      "thumb": "scroll_up",
+      "rock": "scroll_down",
+      "right:hi": "show_help",
+      "right:ell": "open_settings"
+    },
+    "COMBAT": {
+      "left:hi": "open_journal",
+      "left:ell": "transform_wheel",
+      "right:thumb": "dash",
+      "left:fist": "move_stick",
+      "left:thumb": "jump",
+      "right:gun": "shoot",
+      "right:fist": "melee",
+      "right:open": "guard",
+      "right:rock": "special",
+      "action:shoot": "shoot",
+      "action:snap": "dash",
+      "two:ell": "transform_wheel",
+      "two:pinch": "transform_wheel_legacy",
+      "down_thumb": "pause",
+      "right:hi": "toggle_thought",
+      "right:one": "toggle_hints"
+    },
+    "INTERACTION": {
+      "left:hi": "open_journal",
+      "left:ell": "transform_wheel",
+      "right:thumb": "dash",
+      "two:pinch": "transform_wheel_legacy",
+      "right:pinch": "interact",
+      "right:squeeze": "connect_power",
+      "right:pick": "pickup_oxygen",
+      "left:fist": "move_stick",
+      "right:hi": "call_ally",
+      "left:open": "protect_linh",
+      "left:thumb": "jump",
+      "right:open": "guard",
+      "right:gun": "shoot_threat",
+      "right:rock": "special",
+      "right:ell": "open_panel",
+      "right:down_thumb": "pause",
+      "action:shoot": "shoot_threat",
+      "object:pick": "pickup_oxygen",
+      "object:squeeze": "connect_power",
+      "right:fist": "melee",
+      "two:ell": "transform_wheel",
+      "action:snap": "quick_dash",
+      "ok": "confirm_interaction"
+    },
+    "WHEEL": {
+      "left:one": "navigate_previous",
+      "right:one": "navigate_next",
+      "ok": "confirm",
+      "down_thumb": "cancel",
+      "right:pinch": "select_fingers",
+      "two:fist": "select_alienx"
+    }
+  },
+  "timing": {
+    "pose_hold_s": 0.24,
+    "hi_hold_s": 0.6,
+    "action_window_s": 0.8,
+    "interaction_hold_s": 1.0,
+    "release_neutral_s": 0.15,
+    "stale_timeout_s": 0.3,
+    "wheel_l_hold_s": 0.38
+  },
+  "device_test": "CHỜ KIỂM TRA WEBCAM THẬT",
+  "hand_profile": {
+    "mode": "auto",
+    "sensitivity": "normal",
+    "transform": "ell",
+    "shoot": "gun",
+    "special": "rock",
+    "guard": "open",
+    "dash": "thumb",
+    "melee": "ok",
+    "interact": "pinch",
+    "journal": "hi"
+  }
+}

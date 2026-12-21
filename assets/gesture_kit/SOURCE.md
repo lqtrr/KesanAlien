@@ -1,0 +1,1 @@
+Các chuỗi trong synthetic.json do dự án GestureKit cung cấp cho tích hợp này. Đây là 30 chuỗi tổng hợp nội bộ trong 11-data, theo DATA_SOURCES.md của gói kit0244. Không chứa ảnh webcam. Bản Python dùng quy tắc trực tiếp của 00-core và nhóm 01 đến 04. Không kèm bộ mẫu huấn luyện bên ngoài.

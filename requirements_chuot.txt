@@ -1,0 +1,3 @@
+# Chi can file nay neu chay che do chuot/ban phim (--mouse), khong can webcam
+pygame>=2.5
+numpy<2
